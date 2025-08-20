@@ -1,0 +1,50 @@
+{
+  "name": "viem-contract-interaction",
+  "version": "1.0.0",
+  "description": "Node.js project for interacting with smart contracts using Viem",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "cmd": "node --loader ts-node/esm src/main.ts",
+    "whitelist-tokens": "npm run cmd whitelist",
+    "remove-from-whitelist": "npm run cmd remove",
+    "check-whitelist-status": "npm run cmd check",
+    "grant-batch-processor-role": "npm run cmd grant-role",
+    "revoke-batch-processor-role": "npm run cmd revoke-role",
+    "check-batch-processor-role": "npm run cmd check-role",
+    "simulate-collect-payments": "npm run cmd simulate",
+    "validate-payment-requests": "npm run cmd validate",
+    "mint-erc20-tokens": "npm run cmd mint-tokens",
+    "burn-erc20-tokens": "npm run cmd burn-tokens",
+    "transfer-erc20-tokens": "npm run cmd transfer-tokens",
+    "approve-erc20-tokens": "npm run cmd approve-tokens",
+    "check-erc20-balances": "npm run cmd check-balances",
+    "check-erc20-allowances": "npm run cmd check-allowances",
+    "get-erc20-token-info": "npm run cmd token-info",
+    "help": "npm run cmd"
+  },
+  "keywords": [
+    "viem",
+    "ethereum",
+    "smart-contracts",
+    "blockchain",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.21.32",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.9",
+    "typescript": "^5.6.3",
+    "ts-node": "^10.9.2"
+  },
+  "ts-node": {
+    "esm": true,
+    "experimentalSpecifierResolution": "node"
+  },
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+}
